@@ -1,0 +1,8 @@
+proxmox_api_url      = "https://vmhost.local:8006/api2/json"
+proxmox_user         = "NAME@pam!NAME"
+proxmox_token_id     = "TOKEN_NAME@pam!TOKEN_NAME"
+proxmox_token_secret = "SECRET"
+proxmox_node         = "node_name"
+vm_disk_storage      = "vm-store-name"
+pubkey               = "ssh-ed25519 PUB_KEY KEY_NAME"
+password             = "PASSWORD"
