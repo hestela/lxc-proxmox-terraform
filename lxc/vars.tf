@@ -44,9 +44,6 @@ variable "pubkey" {
   description = "ssh public key"
   type        = string
 }
-variable "proxmox_api_url" {
-  type = string
-}
 variable "static_ip" {
   type = string
   default = ""

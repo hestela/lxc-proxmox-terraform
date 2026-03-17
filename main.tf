@@ -20,17 +20,16 @@ module "lxc" {
     data.name => data
   }
 
-  storage         = var.vm_disk_storage
-  node            = var.proxmox_node
-  type            = each.value.type
-  name            = each.value.name
-  password        = base64decode(var.password)
-  pubkey          = var.pubkey
-  size            = each.value.size
-  proxmox_api_url = var.proxmox_api_url
-  onboot          = each.value.onboot
-  mem             = each.value.mem
-  cores           = each.value.cores
-  static_ip       = try(each.value.static_ip, "")
-  gw              = try(each.value.gw, "")
+  storage   = var.vm_disk_storage
+  node      = var.proxmox_node
+  type      = each.value.type
+  name      = each.value.name
+  password  = base64decode(var.password)
+  pubkey    = var.pubkey
+  size      = each.value.size
+  onboot    = each.value.onboot
+  mem       = each.value.mem
+  cores     = each.value.cores
+  static_ip = try(each.value.static_ip, "")
+  gw        = try(each.value.gw, "")
 }

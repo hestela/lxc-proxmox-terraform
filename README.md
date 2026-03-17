@@ -15,6 +15,12 @@ This file is in the .gitignore if you end up forking this repo for your own usag
 I made it simple as I could with creating a user, then an API token for that user and then, under permissions I have Path=/ , user=@terraform, role=@Administrator.
 You may need to follow a guide on how to create a token as I had trouble setting this up the first time. But Administrator role is the easiest to use for this terrform setup.
 
+I have the promox api token id and token set in my bashrc like this (could easily change this to be in the tfvars file):
+```
+export PM_API_TOKEN_SECRET="secret-value-here"
+export PM_API_TOKEN_ID='username@pam!username'
+```
+
 # LXC Types
 In main.tf you will see "type=" in the containers list.
 I have different options setup for "docker" and "normal".
